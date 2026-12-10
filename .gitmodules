@@ -560,9 +560,6 @@
 [submodule "natserv"]
 	path = natserv
 	url = https://github.com/ropensci/natserv
-[submodule "neotoma"]
-	path = neotoma
-	url = https://github.com/ropensci/neotoma
 [submodule "nert"]
 	path = nert
 	url = https://github.com/ropensci/nert

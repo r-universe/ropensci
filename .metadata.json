@@ -2617,15 +2617,6 @@
     }
   },
   {
-    "package": "neotoma",
-    "metadata": {
-      "ropensci_category": "data-access",
-      "ropensci_categories": [
-        "data-access"
-      ]
-    }
-  },
-  {
     "package": "nert",
     "metadata": {
       "review": {
