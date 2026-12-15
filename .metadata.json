@@ -3137,22 +3137,6 @@
     }
   },
   {
-    "package": "pixelclasser",
-    "metadata": {
-      "review": {
-        "id": 406,
-        "status": "reviewed",
-        "version": "0.5.0",
-        "organization": "rOpenSci Software Review",
-        "url": "https://github.com/ropensci/software-review/issues/406"
-      },
-      "ropensci_category": "image-processing",
-      "ropensci_categories": [
-        "image-processing"
-      ]
-    }
-  },
-  {
     "package": "pkgcheck",
     "metadata": {
       "ropensci_category": "scalereprod",

@@ -665,9 +665,6 @@
 [submodule "piggyback"]
 	path = piggyback
 	url = https://github.com/ropensci/piggyback
-[submodule "pixelclasser"]
-	path = pixelclasser
-	url = https://github.com/ropensci/pixelclasser
 [submodule "pkgcheck"]
 	path = pkgcheck
 	url = https://github.com/ropensci-review-tools/pkgcheck
